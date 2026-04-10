@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">albertros</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Albertros Job Platform</h1>
+            <p>Find Your Dream Job Today</p>
+            <button class="cta-button">Browse Jobs</button>
+        </div>
+    </section>
+
+    <section id="jobs" class="section jobs-section">
+        <div class="content-wrapper">
+            <h2>Posted Jobs</h2>
+            <div class="jobs-grid">
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Senior Developer</h3>
+                        <span class="job-location">New York, NY</span>
+                    </div>
+                    <p class="company-name">Tech Corp Inc.</p>
+                    <p class="job-description">We're looking for an experienced developer to join our team.</p>
+                    <div class="job-footer">
+                        <span class="salary">$120K - $150K</span>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>UI/UX Designer</h3>
+                        <span class="job-location">San Francisco, CA</span>
+                    </div>
+                    <p class="company-name">Design Studio Pro</p>
+                    <p class="job-description">Create amazing user experiences for our global audience.</p>
+                    <div class="job-footer">
+                        <span class="salary">$100K - $130K</span>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Product Manager</h3>
+                        <span class="job-location">Boston, MA</span>
+                    </div>
+                    <p class="company-name">Innovate Solutions</p>
+                    <p class="job-description">Lead product strategy and drive growth for our platform.</p>
+                    <div class="job-footer">
+                        <span class="salary">$110K - $140K</span>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Data Scientist</h3>
+                        <span class="job-location">Seattle, WA</span>
+                    </div>
+                    <p class="company-name">Data Analytics Ltd.</p>
+                    <p class="job-description">Analyze complex datasets and build predictive models.</p>
+                    <div class="job-footer">
+                        <span class="salary">$130K - $160K</span>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Marketing Specialist</h3>
+                        <span class="job-location">Los Angeles, CA</span>
+                    </div>
+                    <p class="company-name">Brand Marketing Co.</p>
+                    <p class="job-description">Develop marketing strategies and manage campaigns.</p>
+                    <div class="job-footer">
+                        <span class="salary">$80K - $110K</span>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Full Stack Engineer</h3>
+                        <span class="job-location">Denver, CO</span>
+                    </div>
+                    <p class="company-name">WebDev Solutions</p>
+                    <p class="job-description">Build scalable web applications with modern technologies.</p>
+                    <div class="job-footer">
+                        <span class="salary">$115K - $145K</span>
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="content-wrapper">
+            <h2>About Us</h2>
+            <p>We provide top-tier solutions tailored to your business needs.</p>
+        </div>
+    </section>
+
+    <section id="services" class="section services-section">
+        <div class="content-wrapper">
+            <h2>Post a Job</h2>
+            <p class="section-subtitle">Share your job opportunity with thousands of professionals</p>
+            <form class="job-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="job-title">Job Title</label>
+                        <input type="text" id="job-title" placeholder="e.g., Senior Developer" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" placeholder="Your company name" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input type="text" id="location" placeholder="e.g., New York, NY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="salary">Salary Range</label>
+                        <input type="text" id="salary" placeholder="e.g., $100K - $130K" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Job Description</label>
+                    <textarea id="description" placeholder="Describe the job role and responsibilities" rows="6" required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="category">Job Category</label>
+                        <select id="category" required>
+                            <option value="">Select a category</option>
+                            <option value="tech">Technology</option>
+                            <option value="design">Design</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="sales">Sales</option>
+                            <option value="hr">Human Resources</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="type">Employment Type</label>
+                        <select id="type" required>
+                            <option value="">Select type</option>
+                            <option value="full-time">Full Time</option>
+                            <option value="part-time">Part Time</option>
+                            <option value="contract">Contract</option>
+                            <option value="freelance">Freelance</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Contact Email</label>
+                    <input type="email" id="email" placeholder="your@email.com" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Post This Job</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="content-wrapper">
+            <h2>Portfolio</h2>
+            <p>Showcase of our successful projects and case studies.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="content-wrapper">
+            <h2>Contact Albertros</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@albertros.com">info@albertros.com</a></p>
+                    <p><a href="mailto:jobs@albertros.com">jobs@albertros.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    <p><a href="tel:+1234567891">+1 (234) 567-891</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>Address</h3>
+                    <p>123 Albertros Street</p>
+                    <p>Tech Valley, CA 94025</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Hours</h3>
+                    <p>Monday - Friday: 9 AM - 6 PM</p>
+                    <p>Saturday: 10 AM - 4 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
